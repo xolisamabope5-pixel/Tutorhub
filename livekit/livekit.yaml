@@ -1,0 +1,13 @@
+port: 7880
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 60000
+  use_external_ip: true
+logging:
+  level: info
+
+webhook:
+  api_key: "REPLACE_WITH_LIVEKIT_API_KEY"
+  urls:
+    - "https://YOUR_BACKEND_DOMAIN/api/livekit/webhook"

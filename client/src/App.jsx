@@ -85,37 +85,37 @@ return (
 
 
 
-<Route
-path="/teacher-classes/:id"
-element={<TeacherClasses />}
+<Route 
+path="/teacher-classes/:id" 
+element={<TeacherClasses />} 
 />
 
 
 
-<Route
-path="/manage-learner/:id"
-element={<ManageLearner/>}
+<Route 
+path="/manage-learner/:id" 
+element={<ManageLearner/>} 
 />
 
 
 
-<Route
-path="/tutor-materials/:id"
-element={<TutorMaterials />}
+<Route 
+path="/tutor-materials/:id" 
+element={<TutorMaterials />} 
 />
 
 
 
 
 
-<Route
-path="/learner/assignment/:id"
-element={<LearnerAssignment />}
+<Route 
+path="/learner/assignment/:id" 
+element={<LearnerAssignment />} 
 />
 
-<Route
-path="/learner/document-assignment/:id"
-element={<LearnerDocumentAssignment />}
+<Route 
+path="/learner/document-assignment/:id" 
+element={<LearnerDocumentAssignment />} 
 />
 
 
@@ -134,9 +134,9 @@ element={<LearnerDocumentAssignment />}
 
 
 
-<Route
-path="/tutor-classroom/:id"
-element={<TutorClassroom />}
+<Route 
+path="/tutor-classroom/:id" 
+element={<TutorClassroom />} 
 />
 
 
@@ -147,15 +147,15 @@ element={<TutorClassroom />}
 
 {/* Tutor marking submission */}
 
-<Route
-path="/mark-submission/:id"
+<Route 
+path="/mark-submission/:id" 
 element={<TutorMarkSubmission />}
 />
 
 
 
-<Route
-path="/tutor/mark-submission/:id"
+<Route 
+path="/tutor/mark-submission/:id" 
 element={<TutorMarkSubmission />}
 />
 
@@ -166,33 +166,33 @@ element={<TutorMarkSubmission />}
 
 
 
-<Route
-path="/owner-dashboard"
-element={<OwnerHome />}
+<Route 
+path="/owner-dashboard" 
+element={<OwnerHome />} 
 />
 
 
 
 
-<Route
-path="/create-class"
-element={<CreateClass/>}
+<Route 
+path="/create-class" 
+element={<CreateClass/>} 
 />
 
 
 
 
-<Route
-path="/owner-payment/:id"
-element={<LearnerPayments />}
+<Route 
+path="/owner-payment/:id" 
+element={<LearnerPayments />} 
 />
 
 
 
 
-<Route
-path="/manage-teacher/:id"
-element={<ManageTeacher/>}
+<Route 
+path="/manage-teacher/:id" 
+element={<ManageTeacher/>} 
 />
 
 
@@ -206,17 +206,17 @@ element={<ManageTeacher/>}
 {/* Learner pages */}
 
 
-<Route
-path="/learner/classes"
-element={<MyClasses />}
+<Route 
+path="/learner/classes" 
+element={<MyClasses />} 
 />
 
 
 
 
-<Route
-path="/learner/assignments"
-element={<Assignments />}
+<Route 
+path="/learner/assignments" 
+element={<Assignments />} 
 />
 
 <Route path="/learner/results" element={<LearnerResults />} />
@@ -224,41 +224,41 @@ element={<Assignments />}
 
 
 
-<Route
-path="/learner/lessons"
-element={<Lessons />}
+<Route 
+path="/learner/lessons" 
+element={<Lessons />} 
 />
 
 
 
 
-<Route
-path="/learner/announcements"
-element={<Announcements />}
+<Route 
+path="/learner/announcements" 
+element={<Announcements />} 
 />
 
 
 
 
-<Route
-path="/learner/payments"
-element={<Payments />}
+<Route 
+path="/learner/payments" 
+element={<Payments />} 
 />
 
 
 
 
-<Route
-path="/learner/profile"
-element={<Profile />}
+<Route 
+path="/learner/profile" 
+element={<Profile />} 
 />
 
 
 
 
-<Route
-path="/learner/browse-classes"
-element={<BrowseClasses />}
+<Route 
+path="/learner/browse-classes" 
+element={<BrowseClasses />} 
 />
 
 
@@ -273,9 +273,9 @@ element={<BrowseClasses />}
 
 
 
-<Route
-path="/owner-home"
-element={<OwnerHome />}
+<Route 
+path="/owner-home" 
+element={<OwnerHome />} 
 />
 
 <Route path="/owner-my-classes" element={<OwnerMyClasses />} />
@@ -283,41 +283,41 @@ element={<OwnerHome />}
 
 
 
-<Route
-path="/owner-teachers"
-element={<Teachers />}
+<Route 
+path="/owner-teachers" 
+element={<Teachers />} 
 />
 
 
 
 
-<Route
-path="/owner-learners"
-element={<Learners />}
+<Route 
+path="/owner-learners" 
+element={<Learners />} 
 />
 
 
 
 
-<Route
-path="/owner-payments"
-element={<OwnerPayments />}
+<Route 
+path="/owner-payments" 
+element={<OwnerPayments />} 
 />
 
 
 
 
-<Route
-path="/owner-reports"
-element={<Reports />}
+<Route 
+path="/owner-reports" 
+element={<Reports />} 
 />
 
 
 
 
-<Route
-path="/owner-settings"
-element={<OwnerSettings />}
+<Route 
+path="/owner-settings" 
+element={<OwnerSettings />} 
 />
 
 
@@ -332,25 +332,25 @@ element={<OwnerSettings />}
 
 
 
-<Route
-path="/"
-element={<Home />}
+<Route 
+path="/" 
+element={<Home />} 
 />
 
 
 
 
-<Route
-path="/register"
-element={<Register />}
+<Route 
+path="/register" 
+element={<Register />} 
 />
 
 
 
 
-<Route
-path="/login"
-element={<Login />}
+<Route 
+path="/login" 
+element={<Login />} 
 />
 
 
@@ -365,9 +365,9 @@ element={<Login />}
 
 
 
-<Route
-path="/learner-dashboard"
-element={<LearnerDashboard />}
+<Route 
+path="/learner-dashboard" 
+element={<LearnerDashboard />} 
 />
 
 
@@ -382,17 +382,17 @@ element={<LearnerDashboard />}
 
 
 
-<Route
-path="/admin-login"
-element={<AdminLogin />}
+<Route 
+path="/admin-login" 
+element={<AdminLogin />} 
 />
 
 
 
 
-<Route
-path="/admin"
-element={<Admin />}
+<Route 
+path="/admin" 
+element={<Admin />} 
 />
 
 
@@ -407,25 +407,25 @@ element={<Admin />}
 
 
 
-<Route
-path="/tutor-register"
-element={<TutorRegister />}
+<Route 
+path="/tutor-register" 
+element={<TutorRegister />} 
 />
 
 
 
 
-<Route
-path="/tutor-login"
-element={<TutorLogin />}
+<Route 
+path="/tutor-login" 
+element={<TutorLogin />} 
 />
 
 
 
 
-<Route
-path="/tutor-dashboard"
-element={<TutorDashboard />}
+<Route 
+path="/tutor-dashboard" 
+element={<TutorDashboard />} 
 />
 
 
@@ -440,9 +440,9 @@ element={<TutorDashboard />}
 
 
 
-<Route
-path="/classroom/:id"
-element={<Classroom />}
+<Route 
+path="/classroom/:id" 
+element={<Classroom />} 
 />
 
 
@@ -465,3 +465,5 @@ function App() {
 }
 
 export default App;
+
+

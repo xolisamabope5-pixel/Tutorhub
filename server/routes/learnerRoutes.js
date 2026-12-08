@@ -80,7 +80,7 @@ router.post(
             if (!program || program.status !== "Active") {
                 return res.status(400).json({ message: "This provider is not currently accepting learners." });
             }
-            if (program.providerType !== providerType) {
+            if ((program.providerType || "tuition-centre") !== providerType) {
                 return res.status(400).json({ message: "The selected provider type does not match." });
             }
 
@@ -103,7 +103,7 @@ router.post(
             }
             const existingEmail = await Learner.findOne({ email: learnerData.email.toLowerCase().trim() });
             if (existingEmail) return res.status(409).json({ message: "An account with this email already exists." });
-            if (!req.file) {
+            if (!req.file && !learnerData.paymentProof) {
                 return res.status(400).json({ message: "Please upload your payment proof." });
             }
             learnerData.providerType = providerType;
@@ -592,8 +592,7 @@ router.post("/login", async (req, res) => {
     try {
 
         const { username, email, password } = req.body;
-        const loginIdentifier = String(email || username || "").trim();
-        const emailIdentifier = loginIdentifier.toLowerCase();
+        const loginIdentifier = (email || username || "").toLowerCase().trim();
 
 
         // =============================================
@@ -602,10 +601,7 @@ router.post("/login", async (req, res) => {
 
         const learner =
             await Learner.findOne({
-                $or: [
-                    { email: emailIdentifier },
-                    { username: loginIdentifier }
-                ]
+                $or: [{ email: loginIdentifier }, { username: loginIdentifier }]
             })
             .populate(
                 "programId",

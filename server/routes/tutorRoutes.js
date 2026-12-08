@@ -622,8 +622,7 @@ router.post("/login", async (req, res) => {
     try {
 
         const { username, email, password } = req.body;
-        const loginIdentifier = String(email || username || "").trim();
-        const emailIdentifier = loginIdentifier.toLowerCase();
+        const loginIdentifier = (email || username || "").toLowerCase().trim();
 
 
         // =============================================
@@ -632,10 +631,7 @@ router.post("/login", async (req, res) => {
 
         const tutor =
             await Tutor.findOne({
-                $or: [
-                    { email: emailIdentifier },
-                    { username: loginIdentifier }
-                ]
+                $or: [{ email: loginIdentifier }, { username: loginIdentifier }]
             });
 
 

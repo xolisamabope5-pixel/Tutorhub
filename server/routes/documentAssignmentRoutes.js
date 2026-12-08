@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 
 const multer = require("multer");
-const CloudinaryStorage = require("../config/cloudinaryStorage");
+const CloudinaryMulterStorage = require("../config/cloudinaryStorage");
 const { v2: cloudinary } = require("cloudinary");
 
 const DocumentAssignment = require("../models/DocumentAssignment");
@@ -36,7 +36,7 @@ cloudinary.config({
 // CLOUDINARY STORAGE
 // =============================================
 
-const storage = new CloudinaryStorage({
+const storage = new CloudinaryMulterStorage({
 
     cloudinary,
 

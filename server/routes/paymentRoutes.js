@@ -5,7 +5,7 @@ const router = express.Router();
 
 const Payment = require("../models/Payment");
 const multer = require("multer");
-const CloudinaryStorage = require("../config/cloudinaryStorage");
+const CloudinaryMulterStorage = require("../config/cloudinaryStorage");
 const { v2: cloudinary } = require("cloudinary");
 const Learner = require("../models/learner");
 
@@ -27,7 +27,7 @@ cloudinary.config({
 // CLOUDINARY PAYMENT PROOF STORAGE
 // =====================================================
 
-const storage = new CloudinaryStorage({
+const storage = new CloudinaryMulterStorage({
     cloudinary,
     params: {
         folder: "tutorhub/payment-proofs",

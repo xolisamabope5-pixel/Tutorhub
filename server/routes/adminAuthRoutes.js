@@ -41,8 +41,7 @@ router.post("/login", async (req, res) => {
     try {
 
         const { username, email, password } = req.body;
-        const loginIdentifier = String(email || username || "").trim();
-        const emailIdentifier = loginIdentifier.toLowerCase();
+        const loginIdentifier = String(email || username || "").trim().toLowerCase();
 
 
         // =============================================
@@ -66,7 +65,7 @@ router.post("/login", async (req, res) => {
         // =============================================
 
         const admin =
-            await Admin.findOne({ $or: [{ username: loginIdentifier }, { username: emailIdentifier }] });
+            await Admin.findOne({ username: loginIdentifier });
 
 
         if (!admin) {
